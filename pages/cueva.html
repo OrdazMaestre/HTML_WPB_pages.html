@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Cueva · WildPokeBattle</title>
+  <meta name="description" content="La Cueva, tercer escenario visual de WildPokeBattle.">
+  <link rel="icon" href="data:,">
+
+</head>
+<body class="scene-cueva" data-scene="cueva" data-weather="sun" data-time-of-day="day" data-light-phase="day">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-wpb-body="solid">
+    <a class="brand" href="../index.html">WildPokeBattle</a>
+    <nav aria-label="Principal">
+      <ul class="site-nav">
+        <li><a href="pokedex.html">Pokédex</a></li>
+        <li><a href="ayuda.html">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<img src="img\cuevaARTWORK.png" alt="CUEVA CON VENTISCA" class="artwork" aria-hidden="true">
+
+  <!-- Fondo: paredes de roca y la boca de la cueva, por la que se ve el exterior. -->
+  <div class="cave-decor" aria-hidden="true">
+    <span class="cave-mouth"><span class="celestial-body"></span></span>
+    <span class="cave-mouth-glow"></span>
+    <span class="cave-back-rocks"></span>
+  </div>
+
+  <div class="site-layout cave-layout">
+    <main id="contenido" class="cave-arena">
+      <div class="weather-effects" aria-hidden="true">
+        <span class="weather-layer weather-layer-far"></span>
+        <span class="weather-layer weather-layer-mid"></span>
+        <span class="weather-layer weather-layer-near"></span>
+      </div>
+
+      <div class="cave-ceiling" data-wpb-body="solid"></div>
+      <div class="cave-stalactites" aria-hidden="true"></div>
+
+      <section class="cave-intro" aria-labelledby="titulo-cueva">
+        <p class="eyebrow">Cuaderno de campo · Escenario 3</p>
+        <h1 id="titulo-cueva">La Cueva</h1>
+        <p class="lede">Una galería húmeda bajo la montaña. Del techo cuelgan estalactitas y entre las rocas brillan pequeños cristales.</p>
+      </section>
+
+      <article class="note cave-note cave-hora" data-wpb-body="platform" aria-labelledby="titulo-hora-cueva">
+        <h2 id="titulo-hora-cueva">Hora</h2>
+        <div class="clock-control">
+          <div class="clock-face" role="group" aria-label="Reloj analógico">
+            <span class="clock-number clock-number-12" aria-hidden="true">12</span>
+            <span class="clock-number clock-number-1" aria-hidden="true">1</span>
+            <span class="clock-number clock-number-2" aria-hidden="true">2</span>
+            <span class="clock-number clock-number-3" aria-hidden="true">3</span>
+            <span class="clock-number clock-number-4" aria-hidden="true">4</span>
+            <span class="clock-number clock-number-5" aria-hidden="true">5</span>
+            <span class="clock-number clock-number-6" aria-hidden="true">6</span>
+            <span class="clock-number clock-number-7" aria-hidden="true">7</span>
+            <span class="clock-number clock-number-8" aria-hidden="true">8</span>
+            <span class="clock-number clock-number-9" aria-hidden="true">9</span>
+            <span class="clock-number clock-number-10" aria-hidden="true">10</span>
+            <span class="clock-number clock-number-11" aria-hidden="true">11</span>
+            <div class="clock-hand clock-hand-hour" role="slider" tabindex="0" aria-label="Manecilla de las horas" aria-valuemin="1" aria-valuemax="12" aria-valuenow="12" aria-valuetext="12:00 PM" data-clock-hand="hour"></div>
+            <span class="clock-center" aria-hidden="true"></span>
+          </div>
+          <div class="clock-period" role="group" aria-label="Parte del día">
+            <button type="button" data-period="AM" aria-pressed="false">AM</button>
+            <button type="button" data-period="PM" aria-pressed="true">PM</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="note cave-note cave-clima" data-wpb-body="platform" aria-labelledby="titulo-clima-cueva">
+        <h2 id="titulo-clima-cueva">
+          <button class="weather-trigger" type="button" popovertarget="weather-options" aria-controls="weather-options">
+            Clima <span aria-hidden="true">⌄</span>
+          </button>
+        </h2>
+        <p id="weather-description" aria-live="polite">La luz entra por la boca de la cueva.</p>
+      </article>
+
+      <aside class="cave-column" data-wpb-body="solid" aria-labelledby="titulo-columna">
+        <div class="cave-ledge cave-ledge-high" data-wpb-body="platform"></div>
+        <div class="cave-ledge cave-ledge-low" data-wpb-body="platform"></div>
+        <span class="cave-crystal cave-crystal-column" aria-hidden="true"></span>
+        <section class="cave-plaque">
+          <h2 id="titulo-columna">Columna de piedra</h2>
+          <p>Sus repisas formarán futuras plataformas de ascenso.</p>
+        </section>
+      </aside>
+
+      <article class="route-sign" data-wpb-body="platform" aria-labelledby="titulo-ruta-cueva">
+        <div class="route-sign-board">
+          <h2 id="titulo-ruta-cueva">Ruta: Cueva</h2>
+          <p>Galería bajo la montaña</p>
+        </div>
+      </article>
+
+      <div class="cave-wall-group" aria-hidden="true">
+        <div class="cave-wall" data-wpb-body="wall"></div>
+        <div class="cave-outcrop cave-outcrop-1" data-wpb-body="platform"><span class="cave-crystal"></span></div>
+        <div class="cave-outcrop cave-outcrop-2" data-wpb-body="platform"></div>
+        <div class="cave-outcrop cave-outcrop-3" data-wpb-body="platform"><span class="cave-crystal"></span></div>
+      </div>
+
+      <div class="cave-floor-decor" aria-hidden="true">
+        <span class="cave-stalagmite cave-stalagmite-1"></span>
+        <span class="cave-stalagmite cave-stalagmite-2"></span>
+        <span class="cave-stalagmite cave-stalagmite-3"></span>
+        <span class="cave-crystal cave-crystal-floor-1"></span>
+        <span class="cave-crystal cave-crystal-floor-2"></span>
+      </div>
+
+      <div class="cave-ground" data-wpb-body="solid"></div>
+    </main>
+
+    <aside class="scenario-rail">
+      <nav aria-labelledby="titulo-escenarios">
+        <h2 id="titulo-escenarios">Escenarios</h2>
+        <div class="scenario-scroller">
+          <button class="scenario-scroll" type="button" data-scenario-scroll="previous" aria-label="Ver escenarios anteriores">‹</button>
+          <div class="scenario-viewport" tabindex="0" aria-label="Lista de escenarios desplazable">
+            <!-- La lista se genera en js/scenario-nav.js. En index.html está escrita en HTML. -->
+            <ul class="scenario-list" data-scenario-generate data-scenario-base="../"></ul>
+          </div>
+          <button class="scenario-scroll" type="button" data-scenario-scroll="next" aria-label="Ver más escenarios">›</button>
+        </div>
+        <noscript><p><a href="../index.html">Ver escenarios en el Prado</a></p></noscript>
+      </nav>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Proyecto de fans, gratuito y sin ánimo de lucro. No está afiliado a Nintendo, Game Freak, Creatures Inc. ni The Pokémon Company. <a href="ayuda.html#aviso-legal">Aviso legal</a></p>
+  </footer>
+
+  <div id="wpb-layer" aria-hidden="true"></div>
+
+  <div id="weather-options" class="weather-options" popover="auto" aria-labelledby="weather-options-title">
+    <h2 id="weather-options-title">Elegir clima</h2>
+    <div class="weather-option-list" role="group" aria-label="Climas disponibles">
+      <button type="button" data-weather-option="sun" aria-pressed="true">Sol</button>
+      <button type="button" data-weather-option="intense-sun" aria-pressed="false">Sol intenso</button>
+      <button type="button" data-weather-option="fog" aria-pressed="false">Niebla densa</button>
+      <button type="button" data-weather-option="rain" aria-pressed="false">Lluvia</button>
+      <button type="button" data-weather-option="snow" aria-pressed="false">Nieve</button>
+      <button type="button" data-weather-option="blizzard" aria-pressed="false">Ventisca</button>
+      <button type="button" data-weather-option="sandstorm" aria-pressed="false">Tormenta de arena</button>
+    </div>
+  </div>
+
+  <script type="module" src="../js/scene-controls.js"></script>
+  <script type="module" src="../js/scenario-nav.js"></script>
+</body>
+</html>

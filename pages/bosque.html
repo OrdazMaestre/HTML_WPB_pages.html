@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Bosque · WildPokeBattle</title>
+  <meta name="description" content="El Bosque, segundo escenario visual de WildPokeBattle.">
+  <link rel="icon" href="data:,">
+
+</head>
+<body class="scene-bosque" data-scene="bosque" data-weather="sun" data-time-of-day="day" data-light-phase="day">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-wpb-body="solid">
+    <a class="brand" href="../index.html">WildPokeBattle</a>
+    <nav aria-label="Principal">
+      <ul class="site-nav">
+        <li><a href="pokedex.html">Pokédex</a></li>
+        <li><a href="ayuda.html">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<img src="img\bosqueARTWORK.png" alt="BOSQUE CON NIEBLA" class="artwork" aria-hidden="true">
+
+  <div class="forest-decor" aria-hidden="true">
+    <span class="celestial-body"></span>
+    <span class="forest-canopy canopy-back"></span>
+    <span class="forest-canopy canopy-front"></span>
+    <span class="forest-trunks"></span>
+  </div>
+
+  <div class="site-layout forest-layout">
+    <main id="contenido" class="forest-arena">
+      <div class="weather-effects" aria-hidden="true">
+        <span class="weather-layer weather-layer-far"></span>
+        <span class="weather-layer weather-layer-mid"></span>
+        <span class="weather-layer weather-layer-near"></span>
+      </div>
+
+      <section class="forest-intro" aria-labelledby="titulo-bosque">
+        <p class="eyebrow">Cuaderno de campo · Escenario 2</p>
+        <h1 id="titulo-bosque">El Bosque</h1>
+        <p class="lede">Un claro pequeño entre troncos altos. Las copas apenas dejan pasar el cielo y el suelo se llena de raíces, roca y musgo.</p>
+      </section>
+
+      <article class="note forest-note forest-clima" data-wpb-body="platform" aria-labelledby="titulo-clima-bosque">
+        <h2 id="titulo-clima-bosque">
+          <button class="weather-trigger" type="button" popovertarget="weather-options" aria-controls="weather-options">
+            Clima <span aria-hidden="true">⌄</span>
+          </button>
+        </h2>
+        <p id="weather-description" aria-live="polite">La luz se cuela entre las copas.</p>
+      </article>
+
+      <article class="note forest-note forest-hora" data-wpb-body="platform" aria-labelledby="titulo-hora-bosque">
+        <h2 id="titulo-hora-bosque">Hora</h2>
+        <div class="clock-control">
+          <div class="clock-face" role="group" aria-label="Reloj analógico">
+            <span class="clock-number clock-number-12" aria-hidden="true">12</span>
+            <span class="clock-number clock-number-1" aria-hidden="true">1</span>
+            <span class="clock-number clock-number-2" aria-hidden="true">2</span>
+            <span class="clock-number clock-number-3" aria-hidden="true">3</span>
+            <span class="clock-number clock-number-4" aria-hidden="true">4</span>
+            <span class="clock-number clock-number-5" aria-hidden="true">5</span>
+            <span class="clock-number clock-number-6" aria-hidden="true">6</span>
+            <span class="clock-number clock-number-7" aria-hidden="true">7</span>
+            <span class="clock-number clock-number-8" aria-hidden="true">8</span>
+            <span class="clock-number clock-number-9" aria-hidden="true">9</span>
+            <span class="clock-number clock-number-10" aria-hidden="true">10</span>
+            <span class="clock-number clock-number-11" aria-hidden="true">11</span>
+            <div class="clock-hand clock-hand-hour" role="slider" tabindex="0" aria-label="Manecilla de las horas" aria-valuemin="1" aria-valuemax="12" aria-valuenow="12" aria-valuetext="12:00 PM" data-clock-hand="hour"></div>
+            <span class="clock-center" aria-hidden="true"></span>
+          </div>
+          <div class="clock-period" role="group" aria-label="Parte del día">
+            <button type="button" data-period="AM" aria-pressed="false">AM</button>
+            <button type="button" data-period="PM" aria-pressed="true">PM</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-sign" data-wpb-body="platform" aria-labelledby="titulo-ruta-bosque">
+        <div class="route-sign-board">
+          <h2 id="titulo-ruta-bosque">Ruta: Bosque</h2>
+          <p>Un claro entre troncos altos</p>
+        </div>
+      </article>
+
+      <aside class="forest-tree" data-wpb-body="solid" aria-labelledby="titulo-arbol">
+        <div class="forest-branch forest-branch-high" data-wpb-body="platform"></div>
+        <div class="forest-branch forest-branch-low" data-wpb-body="platform"></div>
+        <section class="forest-tree-copy">
+          <h2 id="titulo-arbol">Árbol viejo</h2>
+          <p>Sus ramas forman futuras plataformas de ascenso.</p>
+        </section>
+      </aside>
+
+      <div class="forest-tall-tree" aria-hidden="true">
+        <div class="forest-tall-trunk" data-wpb-body="wall"></div>
+        <div class="forest-tall-branch forest-tall-branch-1" data-wpb-body="platform"><span class="forest-leaves"></span></div>
+        <div class="forest-tall-branch forest-tall-branch-2" data-wpb-body="platform"><span class="forest-leaves"></span></div>
+        <div class="forest-tall-branch forest-tall-branch-3" data-wpb-body="platform"><span class="forest-leaves"></span></div>
+      </div>
+
+      <aside class="forest-rock" data-wpb-body="wall" aria-labelledby="titulo-roca">
+        <section>
+          <h2 id="titulo-roca">Roca cubierta de musgo</h2>
+          <p>Una pared natural al borde del claro.</p>
+        </section>
+      </aside>
+
+      <div class="forest-ground" data-wpb-body="solid"></div>
+    </main>
+
+    <aside class="scenario-rail">
+      <nav aria-labelledby="titulo-escenarios">
+        <h2 id="titulo-escenarios">Escenarios</h2>
+        <div class="scenario-scroller">
+          <button class="scenario-scroll" type="button" data-scenario-scroll="previous" aria-label="Ver escenarios anteriores">‹</button>
+          <div class="scenario-viewport" tabindex="0" aria-label="Lista de escenarios desplazable">
+            <!-- La lista se genera en js/scenario-nav.js. En index.html está escrita en HTML. -->
+            <ul class="scenario-list" data-scenario-generate data-scenario-base="../"></ul>
+          </div>
+          <button class="scenario-scroll" type="button" data-scenario-scroll="next" aria-label="Ver más escenarios">›</button>
+        </div>
+        <noscript><p><a href="../index.html">Ver escenarios en el Prado</a></p></noscript>
+      </nav>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Proyecto de fans, gratuito y sin ánimo de lucro. No está afiliado a Nintendo, Game Freak, Creatures Inc. ni The Pokémon Company. <a href="ayuda.html#aviso-legal">Aviso legal</a></p>
+  </footer>
+
+  <div id="wpb-layer" aria-hidden="true"></div>
+
+  <div id="weather-options" class="weather-options" popover="auto" aria-labelledby="weather-options-title">
+    <h2 id="weather-options-title">Elegir clima</h2>
+    <div class="weather-option-list" role="group" aria-label="Climas disponibles">
+      <button type="button" data-weather-option="sun" aria-pressed="true">Sol</button>
+      <button type="button" data-weather-option="intense-sun" aria-pressed="false">Sol intenso</button>
+      <button type="button" data-weather-option="fog" aria-pressed="false">Niebla densa</button>
+      <button type="button" data-weather-option="rain" aria-pressed="false">Lluvia</button>
+      <button type="button" data-weather-option="snow" aria-pressed="false">Nieve</button>
+      <button type="button" data-weather-option="blizzard" aria-pressed="false">Ventisca</button>
+      <button type="button" data-weather-option="sandstorm" aria-pressed="false">Tormenta de arena</button>
+    </div>
+  </div>
+
+  <script type="module" src="../js/scene-controls.js"></script>
+  <script type="module" src="../js/scenario-nav.js"></script>
+</body>
+</html>
